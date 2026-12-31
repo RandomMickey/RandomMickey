@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#e8a900"/><stop offset=".55" stop-color="#f7d000"/><stop offset="1" stop-color="#fff07a"/></linearGradient>
+<radialGradient id="r"><stop stop-color="#f7d000"/><stop offset=".35" stop-color="#f7d000" stop-opacity=".42"/><stop offset="1" stop-color="#f7d000" stop-opacity="0"/></radialGradient>
+<clipPath id="p"><rect width="1280" height="360" rx="26"/></clipPath></defs>
+<g clip-path="url(#p)"><rect width="1280" height="360" fill="#070705"/>
+<circle cx="1060" cy="120" r="520" fill="url(#r)" opacity=".26"/><circle cx="80" cy="360" r="420" fill="url(#r)" opacity=".1"/>
+<path d="M32 0V360M96 0V360M160 0V360M224 0V360M288 0V360M352 0V360M416 0V360M480 0V360M544 0V360M608 0V360M672 0V360M736 0V360M800 0V360M864 0V360M928 0V360M992 0V360M1056 0V360M1120 0V360M1184 0V360M1248 0V360M0 32H1280M0 96H1280M0 160H1280M0 224H1280M0 288H1280M0 352H1280" stroke="#f7d000" stroke-opacity=".05" stroke-width="1"/>
+<rect x=".5" y=".5" width="1279" height="359" rx="26" fill="none" stroke="#f7d000" stroke-opacity=".28"/>
+
+<text x="72" y="84" font-family="Consolas, Menlo, monospace" font-size="18" letter-spacing="4" fill="#f7d000" opacity=".85">FREE SERIES · JANUARY 1-25, 2027 · 7:30 PM ET</text>
+<text x="70" y="160" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="url(#g)">Zero to Agentic Trader</text>
+<text x="72" y="214" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="26" fill="#e9e6da">25 nights, from never opening a terminal to your own AI trading</text>
+<text x="72" y="250" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="26" fill="#e9e6da">research setup. Your AI does the typing. You keep every decision.</text>
+<g font-family="Consolas, Menlo, monospace" font-size="20" fill="#070705" font-weight="700">
+<rect x="72" y="286" width="165" height="40" rx="8" fill="#f7d000"/><text x="94" y="313">MIT license</text>
+<rect x="253" y="286" width="198" height="40" rx="8" fill="#f7d000"/><text x="275" y="313">489 tests pass</text>
+<rect x="467" y="286" width="209" height="40" rx="8" fill="#f7d000"/><text x="489" y="313">Windows and Mac</text>
+<rect x="692" y="286" width="242" height="40" rx="8" fill="#f7d000"/><text x="714" y="313">Paper and sim only</text>
+</g></g></svg>

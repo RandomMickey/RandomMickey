@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
+<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#e8a900"/><stop offset=".55" stop-color="#f7d000"/><stop offset="1" stop-color="#fff07a"/></linearGradient>
+<radialGradient id="r"><stop stop-color="#f7d000"/><stop offset=".35" stop-color="#f7d000" stop-opacity=".42"/><stop offset="1" stop-color="#f7d000" stop-opacity="0"/></radialGradient>
+<clipPath id="p"><rect width="1280" height="460" rx="26"/></clipPath></defs>
+<g clip-path="url(#p)"><rect width="1280" height="460" fill="#070705"/>
+<circle cx="1060" cy="120" r="520" fill="url(#r)" opacity=".26"/><circle cx="80" cy="460" r="420" fill="url(#r)" opacity=".1"/>
+<path d="M32 0V460M96 0V460M160 0V460M224 0V460M288 0V460M352 0V460M416 0V460M480 0V460M544 0V460M608 0V460M672 0V460M736 0V460M800 0V460M864 0V460M928 0V460M992 0V460M1056 0V460M1120 0V460M1184 0V460M1248 0V460M0 32H1280M0 96H1280M0 160H1280M0 224H1280M0 288H1280M0 352H1280M0 416H1280" stroke="#f7d000" stroke-opacity=".05" stroke-width="1"/>
+<rect x=".5" y=".5" width="1279" height="459" rx="26" fill="none" stroke="#f7d000" stroke-opacity=".28"/>
+
+<text x="72" y="96" font-family="Consolas, Menlo, monospace" font-size="18" letter-spacing="4" fill="#f7d000" opacity=".85">ORIGINAL FOUNDER · THE DAILY PROFILER</text>
+<text x="70" y="190" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="url(#g)">Matthew Mickey</text>
+<text x="72" y="248" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="28" fill="#e9e6da">U.S. Army Officer (Ret.). Former institutional desk leader, risk and operations.</text>
+<text x="72" y="290" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="28" fill="#e9e6da">Data-driven trader and veteran advocate, building trading research tools with AI.</text>
+<line x1="72" y1="338" x2="1208" y2="338" stroke="#f7d000" stroke-opacity=".25"/>
+<text x="72" y="392" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f7d000">Process over prediction.</text>
+<text x="420" y="392" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="26" fill="#a9a597">No signals. No hype. The data says.</text>
+<g transform="translate(1090,58) scale(.75)" opacity=".9">
+<rect x="0" y="60" width="18" height="70" fill="#f7d000"/><line x1="9" y1="40" x2="9" y2="150" stroke="#f7d000" stroke-width="2"/>
+<rect x="40" y="30" width="18" height="60" fill="#e9e6da"/><line x1="49" y1="10" x2="49" y2="110" stroke="#e9e6da" stroke-width="2"/>
+<rect x="80" y="45" width="18" height="40" fill="#f7d000"/><line x1="89" y1="25" x2="89" y2="105" stroke="#f7d000" stroke-width="2"/>
+<rect x="120" y="0" width="18" height="80" fill="#f7d000"/><line x1="129" y1="-15" x2="129" y2="100" stroke="#f7d000" stroke-width="2"/>
+</g></g></svg>
